@@ -1,0 +1,174 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<title>Untitled Document</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style>
+
+.navbar {
+  overflow: hidden;
+  background-color:#333333;
+  padding-left: 15%;
+}
+
+.navbar a {
+  float: left;
+  font-size: 14px;
+  color:#FFFFFF;
+  text-align: center;
+  padding:14px;
+  text-decoration: none;
+  outline: none;
+  font-weight:bold;
+}
+
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown .dropbtn {
+  font-size: 14px;  
+  border: none;
+  outline: none;
+  color:#FFFFFF;
+  font-weight: bold;
+  padding: 14px 12px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+
+.navbar a:hover, .dropdown:hover .dropbtn {
+  background-color:#003366;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color:#CCCCCC;
+  min-width: 140px;
+  
+  box-shadow: 0px 8px 12px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 12px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color:#FFFFFF;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+</style>
+
+</head>
+<script language="javascript">
+function signout()
+{
+window.open("adlogin1.php");
+self.close();
+
+}
+
+</script>
+<body>
+<div class="navbar">
+  <a href="adpasschange1.php">Change Password</a>
+ 
+  <div class="dropdown">
+    <button class="dropbtn">Registration
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="staffreg1.php">Staff</a>
+      <a href="hospreg1.php">Hospitals</a>
+	 
+    </div>
+  </div>
+   
+  <div class="dropdown">
+    <button class="dropbtn">Feedback Reply
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="freply1.php">To Staff</a>
+      <a href="freply11.php">To Organization</a>
+      <a href="freply111.php">To Patient</a>
+           
+
+    </div>
+  </div>
+  
+	
+  <div class="dropdown">
+    <button class="dropbtn">Send Announcements
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="ann1.php">To All</a>
+      <a href="ann11.php">To All Staff</a>
+      <a href="ann111.php">To All Organization</a>
+<a href="ann1111.php">To All Patient</a>
+
+    </div>
+  </div>
+  
+  <div class="dropdown">
+    <button class="dropbtn">Organization List
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="approvedorg_adm.php">Approved</a>
+      <a href="rejectedorg_adm.php">Rejected</a>
+     
+<a href="waitingorg_adm.php">Waiting</a>
+
+    </div>
+  </div>
+  
+  
+  <div class="dropdown">
+    <button class="dropbtn">Patients
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="patientslist.php">Existing</a>
+      <a href="released_patintslist_adm.php">Released</a>
+     
+<a href="released_patintslist_success_adm.php">Released with Success</a>
+<a href="released_patintslist_failure_adm.php">Released with Failure</a>
+
+    </div>
+  </div>
+ 
+ 
+  <div class="dropdown">
+    <button class="dropbtn">Views
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="stafflist.php">Staff List</a>
+      <a href="patientslist_adm.php">Patient List</a>
+     
+
+    </div>
+  </div>
+  
+    <a href="comment1.php">Users Comment</a>
+    <a href="javascript:signout()">Signout</a>
+   
+</div>
+</body>
+</html>
